@@ -229,7 +229,7 @@ function construire(P) {
   const avecNotes = (P.etapes || []).some(e => propre(e.note));
   if (!avecNotes) { const th = document.querySelector("table.etapes thead th:last-child"); if (th) th.remove(); }
   $("etapes").innerHTML = (P.etapes || []).map(e =>
-    `<tr><td class="nw"><b>${e.jour}</b></td><td>${[e.de, e.a].filter(Boolean).join(" > ") || "-"}</td><td class="mono nw">${fmt(e.km)}</td><td class="mono nw">${e.dplus == null ? "-" : fmt(e.dplus) + " m"}</td>${avecTemps ? `<td class="mono nw">${e.duree || "-"}</td>` : ""}${avecNotes ? `<td>${propre(e.note)}</td>` : ""}</tr>`
+    `<tr><td class="nw col-jour"><b>${e.jour}</b></td><td class="col-trajet">${[e.de, e.a].filter(Boolean).join(" > ") || "-"}</td><td class="mono nw col-chiffre" data-l="Km">${fmt(e.km)}</td><td class="mono nw col-chiffre" data-l="D+">${e.dplus == null ? "-" : fmt(e.dplus) + " m"}</td>${avecTemps ? `<td class="mono nw col-chiffre" data-l="Durée">${e.duree || "-"}</td>` : ""}${avecNotes ? `<td class="col-notes">${propre(e.note)}</td>` : ""}</tr>`
   ).join("");
 
   // --- Galerie photos (section masquée s'il n'y en a pas) ---
@@ -379,8 +379,8 @@ function carteProfilFeuille(P) {
   // Un clic sur une ligne remonte à la carte, zoome sur le point et ouvre sa bulle.
   $("feuille").innerHTML = P.pois.map((p, i) => `<tr data-i="${i}" data-type="${p.type}">
       <td class="km">${p.km.toFixed(1)}</td>
-      <td><span class="type"><span class="rond" style="background:${couleur(p)}"></span>${p.type === "mont" ? NOM_NIVEAU[p.niveau] || "Montée" : (TYPES[p.type] || {}).nom || p.type}</span></td>
-      <td>${p.nom}</td><td>${p.info || ""}</td></tr>`).join("");
+      <td class="col-type"><span class="type"><span class="rond" style="background:${couleur(p)}"></span>${p.type === "mont" ? NOM_NIVEAU[p.niveau] || "Montée" : (TYPES[p.type] || {}).nom || p.type}</span></td>
+      <td class="col-lieu">${p.nom}</td><td class="col-detail">${p.info || ""}</td></tr>`).join("");
   $("feuille").onclick = e => {
     const tr = e.target.closest("tr"); if (!tr) return;
     const m = marqueurs[+tr.dataset.i];

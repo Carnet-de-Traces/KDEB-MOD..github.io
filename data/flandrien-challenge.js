@@ -21,16 +21,16 @@ window.PARCOURS["flandrien-challenge"] = {
     "Flandre-Orientale",
     "Heuvelland"
   ],
-  "chapeau": "[Exemple à remplacer] Les 59 monts et secteurs pavés des Flandres en une seule journée, du Mur de Grammont au Mont Kemmel, avec une arrivée à Ypres.",
+  "chapeau": "Les 59 monts et secteurs pavés du Flandrien Challenge en une seule journée : 304 km de la gare de Grammont à la Grand-Place d'Ypres. Cinquante segments dans les Ardennes flamandes, du Mur au Kluisberg, une longue liaison à plat, puis les neuf bosses de l'Heuvelland autour du Kemmel.",
   "photo_principale": null,
   "photos": [],
   "duree": "1 jour",
   "pct_hors_bitume": null,
   "pct_singletrack": null,
-  "description_courte": "[Exemple à remplacer] Les 59 monts et secteurs pavés des Flandres, de Grammont à Ypres. Deux lignes pour donner envie et situer le parcours.",
-  "terrain_machine": "[À compléter] Type de revêtement, vélo utilisé, pneus conseillés.",
+  "description_courte": "Les 59 monts et secteurs pavés des Flandres d'une traite, du Mur de Grammont au Kemmel, avec arrivée à Ypres.",
+  "terrain_machine": "Petites routes de campagne et nombreux secteurs pavés : certains presque plats (Paddestraat, Haaghoek, Mariaborrestraat), d'autres en forte pente, comme le Koppenberg, le Paterberg ou le Kemmel côté Ossuaire, au-delà de 20 %.",
   "saison": "[À compléter] Meilleure période, ce qu'il faut éviter.",
-  "ravitaillement": "[À compléter] Où trouver de l'eau et à manger, distances sans ravitaillement.",
+  "ravitaillement": "Le parcours traverse de nombreux villages avec bars, restaurants et commerces. Entre le Kluisberg (km 210) et le Lettenberg (km 269), aucun segment : c'est le bon moment pour un vrai repas.",
   "infos_complementaires": "[À compléter] Accès en train, hébergement, points d'attention.",
   "auteur": "Kévin",
   "date_trace": "septembre 2026",
@@ -43,18 +43,18 @@ window.PARCOURS["flandrien-challenge"] = {
     "technique": 4,
     "physique": 8,
     "logistique": 2,
-    "note": "Notes d'exemple, à ajuster."
+    "note": ""
   },
   "points_forts": [
-    "[Exemple] Les murs mythiques du Tour des Flandres : Mur, Koppenberg, Paterberg, Oude Kwaremont.",
-    "[Exemple] La traversée des Monts de Flandres en fin de journée, avec le Kemmel."
+    "Les murs du Tour des Flandres enchaînés dans la même journée : Mur de Grammont, Koppenberg, Taaienberg, Paterberg, Vieux Quaremont.",
+    "Les monts de l'Heuvelland en final, avec les deux versants pavés du Kemmel."
   ],
   "a_savoir": [
-    "[Exemple] Le Koppenberg et le Paterberg dépassent 20 % sur pavés : prévoir un petit braquet.",
-    "[Exemple] Trajet en aller simple : organiser le retour depuis Ypres."
+    "Le Mur, le Koppenberg, le Paterberg et le Kemmel côté Ossuaire dépassent 20 % sur pavés : prévoir un petit braquet.",
+    "Les montées les plus dures se suivent entre le km 158 et le km 202 (Koppenberg, Taaienberg, Kanarieberg, Paterberg, Vieux Quaremont), avec déjà beaucoup de kilomètres dans les jambes."
   ],
   "hebergement": "[À compléter] Bivouac, campings, gîtes ou hôtels conseillés.",
-  "acces": "[À compléter] Gares de départ et d'arrivée, parking, train avec vélo.",
+  "acces": "Départ à la gare de Grammont (Geraardsbergen), arrivée sur la Grand-Place d'Ypres, près de la gare. Parkings gratuits près des deux gares. Parcours en aller simple : prévoir le retour d'Ypres.",
   "etapes": [
     {
       "jour": "Jour 1",
@@ -62,7 +62,7 @@ window.PARCOURS["flandrien-challenge"] = {
       "a": "Ypres",
       "km": 304,
       "dplus": 3090,
-      "note": "[Exemple] Ardennes flamandes jusqu'au km 210, liaison plate, puis Heuvelland."
+      "note": "Ardennes flamandes jusqu'au km 210, liaison plate de 59 km, puis Heuvelland du km 269 au km 289."
     }
   ],
   "pois": [
@@ -598,5 +598,7 @@ window.PARCOURS["flandrien-challenge"] = {
       "info": "69 m · 2 % / 4 % · ?"
     }
   ],
-  "pois_exclus": []
+  "pois_exclus": [],
+  "pois_auto": true,
+  "pois_rayon_m": 1000
 };

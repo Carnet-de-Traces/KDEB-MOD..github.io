@@ -53,7 +53,7 @@ document.getElementById("fond").innerHTML = courbesDeNiveau();
 (async function () {
   const listes = await chargerListes();                       // { nord: [...], france: [...] }
   const noms = [...new Set(CATEGORIES.flatMap(c => listes[c.id]))];
-  const parcours = (await Promise.all(noms.map(chargerParcours))).filter(Boolean);
+  const parcours = (await Promise.all(noms.map(n => chargerParcours(n, false)))).filter(Boolean);
   parcours.forEach(p => p.categorie = categorieDe(p.slug, listes).id);
   construireAccueil(parcours);
   afficherErreurs();

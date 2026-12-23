@@ -606,3 +606,50 @@ body.courte .hero { min-height: 58vh; }                     /* fiche courte : ba
   .editorial.page-parcours .hero .fond:has(img) { height: 46vh; }
   .editorial .stat:first-child { padding-left: 0; }
 }
+
+
+/* ---------------------------------------------------------------------
+   19. AMÉLIORATIONS DU 23/12/2026 (téléphone, carte de l'accueil)
+   --------------------------------------------------------------------- */
+/* Grande carte de l'accueil un peu moins haute sur ordinateur */
+.editorial #carte-globale { height: min(62vh, 520px); }
+
+@media (max-width: 700px) {
+  /* En-tête : logo puis les deux catégories sur une seule ligne */
+  .editorial .menu { flex-wrap: nowrap; gap: 0; max-width: 100%; }
+  .editorial .entete .contenu { padding-top: 10px; padding-bottom: 6px; }
+  .editorial .onglet { font-size: 13px; padding: 8px 8px; }
+
+  /* Barre de chiffres : deux colonnes ; le dernier chiffre seul prend toute la largeur */
+  .editorial .stats .contenu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .editorial .stat { padding: 12px 10px; }
+  .editorial .stat:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .editorial .stat:nth-child(n+3) { border-top: 1px solid var(--e-filet); }
+  .editorial .stat:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .editorial .stat b { font-size: 17px; }
+
+  /* Feuille de route : une fiche par point au lieu d'un tableau trop large */
+  .feuille thead { display: none; }
+  .feuille table, .feuille tbody { display: block; }
+  .feuille tr { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 12px; padding: 10px 12px; border-top: 1px solid var(--e-filet, #eee7da); }
+  .feuille tr:first-child { border-top: 0; }
+  .feuille td { padding: 0; border: 0; }
+  .feuille td.km { grid-row: 1 / span 3; padding-top: 1px; }
+  .feuille td.col-type { font-size: 12px; color: var(--e-gris, #666); }
+  .feuille td.col-lieu { font-weight: 600; }
+  .feuille td.col-detail { font-size: 13px; color: var(--e-gris2, #444); }
+
+  /* Étapes : une fiche par jour (jour et trajet, puis chiffres, puis notes) */
+  .defile { overflow-x: visible; }
+  .etapes thead { display: none; }
+  .etapes, .etapes tbody { display: block; }
+  .etapes tr { display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 12px 0; border-top: 1px solid var(--e-filet, #ddd); }
+  .etapes tr:first-child { border-top: 0; }
+  .etapes td { padding: 0; border: 0; }
+  .etapes td.col-jour { flex: 0 0 auto; }
+  .etapes td.col-trajet { flex: 1 1 70%; }
+  .etapes td.col-chiffre { font-size: 14px; }
+  .etapes td.col-chiffre::before { content: attr(data-l) " "; font-family: "Barlow Condensed", sans-serif; letter-spacing: .1em; color: var(--e-gris, #666); font-size: 12px; text-transform: uppercase; }
+  .etapes td.col-notes { flex: 1 1 100%; font-size: 14px; color: var(--e-gris2, #444); white-space: normal; }
+}
+

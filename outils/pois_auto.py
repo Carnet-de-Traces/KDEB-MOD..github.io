@@ -90,8 +90,11 @@ RECHERCHES = [
 ]
 # Version des résultats : la changer fait refaire tous les POI automatiques.
 # (Elle ne bouge pas quand seule la façon d'interroger les serveurs change.)
-VERSION_ROBOT = 2
-SIGNATURE_RECHERCHES = hashlib.md5((str(RECHERCHES) + f"v{VERSION_ROBOT}").encode()).hexdigest()[:6]
+VERSION_ROBOT = 3   # v3 (23/12/2026) : distance maximale par type (RAYON_PAR_TYPE)
+# Distance maximale à la trace pour certains types, en mètres (sinon : la zone de la fiche).
+# Bars, restaurants et commerces sont très nombreux en ville : on garde les plus proches.
+RAYON_PAR_TYPE = {"resto": 300, "ravito": 500}
+SIGNATURE_RECHERCHES = hashlib.md5((str(RECHERCHES) + str(RAYON_PAR_TYPE) + f"v{VERSION_ROBOT}").encode()).hexdigest()[:6]
 ESSAI = "--essai" in sys.argv
 FICHIER_ETAT = "data/pois/etat.js"   # sans « _ » au début : GitHub Pages masque ces fichiers
 
@@ -295,7 +298,7 @@ def generer(nom, rayon, suivi):
         k = math.cos(math.radians(lat))
         i = min(range(len(points)), key=lambda j: (points[j][0] - lat) ** 2 + ((points[j][1] - lon) * k) ** 2)
         ecart = distance_m((lat, lon), points[i])
-        if ecart > rayon:                                # le rectangle déborde : on ne garde que la bonne distance
+        if ecart > min(rayon, RAYON_PAR_TYPE.get(type_site, rayon)):   # trop loin pour ce type (ou hors zone)
             continue
         pois.append({"type": type_site, "nom": tags.get("name", nom_defaut), "km": round(cumul[i] / 1000, 1),
                      "lat": round(lat, 5), "lon": round(lon, 5),

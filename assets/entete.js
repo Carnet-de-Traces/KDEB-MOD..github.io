@@ -175,9 +175,10 @@ const MENTION_CARTES = "Fonds de carte © Esri, contributeurs OpenStreetMap, Ope
 //    rouge s'affiche en bas de la page au lieu d'une page blanche.
 // ---------------------------------------------------------------------
 
-// "?v=..." oblige le navigateur à relire les fichiers à chaque visite
-// (une mise à jour envoyée sur GitHub apparaît tout de suite).
-const VERSION = "?v=" + Date.now();
+// "?v=..." : le navigateur garde les données en mémoire 10 minutes au plus
+// (même durée que GitHub Pages), puis les relit. Une mise à jour envoyée sur
+// GitHub apparaît donc en 10 minutes au plus (Ctrl+F5 pour la voir tout de suite).
+const VERSION = "?v=" + Math.floor(Date.now() / 600000);
 
 // Liste des problèmes rencontrés, affichée par afficherErreurs()
 const ERREURS = [];
@@ -202,11 +203,13 @@ function chargerScript(chemin) {
 
 // Charge les textes + la trace d'un parcours et les réunit.
 // Renvoie le parcours complet, ou null s'il y a un problème (noté dans ERREURS).
-async function chargerParcours(nom) {
+// avecPois = false : l'accueil et les pages catégorie n'ont pas besoin des
+// points d'intérêt (fichiers lourds) : on ne les charge pas.
+async function chargerParcours(nom, avecPois = true) {
   const [texteTrouve, traceTrouvee] = await Promise.all([
     chargerScript("data/" + nom + ".js"),
     chargerScript("data/traces/" + nom + ".js"),
-    chargerScript("data/pois/" + nom + ".js")      // facultatif : pas d'erreur s'il n'existe pas
+    avecPois ? chargerScript("data/pois/" + nom + ".js") : true   // facultatif : pas d'erreur s'il n'existe pas
   ]);
   const textes = (window.PARCOURS || {})[nom];
   const trace = (window.TRACES || {})[nom];
@@ -271,7 +274,7 @@ function libelleFiche(P) {
 function propre(v) {
   if (Array.isArray(v)) return v.map(propre).filter(Boolean);
   if (v == null) return "";
-  return String(v).replace(/\s*\[\s*à compléter\s*\][\s\S]*$/i, "").replace(/^\s*à compléter\s*\.?\s*$/i, "").trim();
+  return String(v).replace(/^\s*\[\s*exemple[^\]]*\][\s\S]*$/i, "").replace(/\s*\[\s*à compléter\s*\][\s\S]*$/i, "").replace(/^\s*à compléter\s*\.?\s*$/i, "").trim();
 }
 
 // decrire(texte) : remplace la description de la page (texte sous le titre dans

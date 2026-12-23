@@ -52,7 +52,7 @@ decrire(CAT.chapo || CAT.accroche);
 // ---------------------------------------------------------------------
 (async function () {
   const listes = await chargerListes();
-  const traces = (await Promise.all((listes[CAT.id] || []).map(chargerParcours))).filter(Boolean);
+  const traces = (await Promise.all((listes[CAT.id] || []).map(n => chargerParcours(n, false)))).filter(Boolean);
   construire(traces);
   afficherErreurs();
 })();
@@ -104,9 +104,20 @@ function construire(traces) {
   //        Une rangée de boutons n'apparaît que si elle permet vraiment de trier.
   const choix = {
     activite: MENU.some(m => m.id === PARAMS.get("a")) ? PARAMS.get("a") : "tout",
-    pratique: "tout",
+    pratique: PARAMS.get("p") || "tout",
     duree:    ["journee", "plusieurs-jours"].includes(PARAMS.get("d")) ? PARAMS.get("d") : "tout",
-    tranche:  0
+    tranche:  Math.max(0, Math.min(TRANCHES_KM.length - 1, parseInt(PARAMS.get("k"), 10) || 0))
+  };
+  if (choix.pratique !== "tout" && !traces.some(p => p.pratique === choix.pratique)) choix.pratique = "tout";
+  // Les filtres choisis sont gardés dans l'adresse de la page : en revenant
+  // d'une fiche (bouton Retour), on retrouve la même sélection.
+  const memoriser = () => {
+    const q = new URLSearchParams({ c: CAT.id });
+    if (choix.activite !== "tout") q.set("a", choix.activite);
+    if (choix.pratique !== "tout") q.set("p", choix.pratique);
+    if (choix.duree !== "tout") q.set("d", choix.duree);
+    if (choix.tranche) q.set("k", choix.tranche);
+    try { history.replaceState(null, "", "?" + q.toString()); } catch (e) { /* fichier ouvert sur le PC : sans effet */ }
   };
   const passe = (p, sauf) =>
     (sauf === "activite" || choix.activite === "tout" || p.activite === choix.activite) &&
@@ -123,6 +134,7 @@ function construire(traces) {
     }
     document.getElementById("nb-visibles").textContent = visibles.length;
     document.getElementById("aucune").hidden = visibles.length > 0 || !traces.length;
+    memoriser();
     if (visibles.length) carte.fitBounds(L.latLngBounds(visibles.flatMap(p => p.trace.map(x => [x[0], x[1]]))), { padding: [30, 30] });
   };
   // Fabrique une rangée de boutons : [code, texte, couleur éventuelle]
@@ -144,7 +156,7 @@ function construire(traces) {
   rangee("filtres-duree", "duree",
     [["tout", "Toutes durées"], ...MENU[0].sous.map(s => [s.id, s.nom])], p => dureeDe(p));
   const zoneD = document.getElementById("filtres-distance");
-  TRANCHES_KM.forEach(([nom], i) => zoneD.appendChild(bouton(nom, i === 0, b => { choix.tranche = i; activer(zoneD, b); appliquer(); })));
+  TRANCHES_KM.forEach(([nom], i) => zoneD.appendChild(bouton(nom, i === choix.tranche, b => { choix.tranche = i; activer(zoneD, b); appliquer(); })));
   appliquer();
 }
 

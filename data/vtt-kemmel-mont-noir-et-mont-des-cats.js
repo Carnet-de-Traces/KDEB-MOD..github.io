@@ -105,5 +105,7 @@ window.PARCOURS["vtt-kemmel-mont-noir-et-mont-des-cats"] = {
   "pois_exclus": [],
   "auteur": "Kévin",
   "date_trace": "",
-  "origine_trace": "Trace roulée et testée par Kévin."
+  "origine_trace": "Trace roulée et testée par Kévin.",
+  "pois_auto": true,
+  "pois_rayon_m": 1000
 };

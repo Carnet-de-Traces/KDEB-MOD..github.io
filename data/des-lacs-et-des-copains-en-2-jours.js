@@ -50,5 +50,7 @@ window.PARCOURS["des-lacs-et-des-copains-en-2-jours"] = {
   "auteur": "Kévin",
   "date_trace": "avril 2025",
   "date_maj": "octobre 2026",
-  "origine_trace": "Trace enregistrée par Kévin."
+  "origine_trace": "Trace enregistrée par Kévin.",
+  "pois_auto": true,
+  "pois_rayon_m": 1000
 };
