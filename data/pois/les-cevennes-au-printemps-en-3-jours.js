@@ -1,7 +1,7 @@
 // Fichier GÉNÉRÉ par le robot POI (OpenStreetMap, rayon 1000 m) : ne pas modifier à la main.
 // Pour supprimer un point : ajoute son code "osm" dans "pois_exclus" de data/les-cevennes-au-printemps-en-3-jours.js
-// auto : rayon=1000 trace=6438855656 recherches=2cee00
-// éléments OpenStreetMap reçus par morceau de 25 km : [82, 22, 31, 21, 24, 92]
+// auto : rayon=1000 trace=6438855656 recherches=1da4d0
+// éléments OpenStreetMap reçus par tranche de 25 km : [82, 22, 31, 21, 24, 92]
 window.POIS = window.POIS || {};
 window.POIS["les-cevennes-au-printemps-en-3-jours"] = [
   {"type": "bivouac", "nom": "Abri", "km": 0.1, "lat": 44.3258, "lon": 3.59647, "info": "Abri · à 20 m de la trace", "osm": "way/1507452130"},
@@ -25,10 +25,10 @@ window.POIS["les-cevennes-au-printemps-en-3-jours"] = [
   {"type": "vue", "nom": "Point de vue", "km": 4.6, "lat": 44.32641, "lon": 3.57382, "info": "Point de vue · à 150 m de la trace", "osm": "node/2540621304"},
   {"type": "bivouac", "nom": "Abri", "km": 18.2, "lat": 44.26961, "lon": 3.49645, "info": "Abri · à 380 m de la trace", "osm": "way/223382207"},
   {"type": "bivouac", "nom": "Abri de Tabilloux", "km": 32.5, "lat": 44.18438, "lon": 3.5388, "info": "Abri · 1206 m · à 820 m de la trace", "osm": "node/8175961025"},
+  {"type": "eau", "nom": "Point d'eau potable", "km": 35.4, "lat": 44.16457, "lon": 3.54965, "info": "Point d'eau potable · à 20 m de la trace", "osm": "node/14063172862"},
   {"type": "vue", "nom": "Point de vue", "km": 44.7, "lat": 44.11989, "lon": 3.59218, "info": "Point de vue · à 0 m de la trace", "osm": "node/9178864251"},
   {"type": "vue", "nom": "Point de vue", "km": 45.0, "lat": 44.11832, "lon": 3.58974, "info": "Point de vue · à 130 m de la trace", "osm": "node/13116233336"},
   {"type": "vue", "nom": "L’Hort de Dieu", "km": 45.1, "lat": 44.11408, "lon": 3.58412, "info": "Point de vue · à 620 m de la trace", "osm": "node/4358685522"},
-  {"type": "eau", "nom": "Point d'eau potable", "km": 46.7, "lat": 44.12099, "lon": 3.58191, "info": "Point d'eau potable · à 60 m de la trace", "osm": "node/417083001"},
   {"type": "bivouac", "nom": "Gîte d'étape du Mont Aigoual", "km": 46.7, "lat": 44.12138, "lon": 3.58176, "info": "Chambre d'hôtes · à 30 m de la trace", "osm": "node/417083004"},
   {"type": "resto", "nom": "Station AltiAigoual", "km": 46.7, "lat": 44.12144, "lon": 3.58178, "info": "Bar · horaires : Mo-Su 08:00-21:00 · à 20 m de la trace", "osm": "node/4246093463"},
   {"type": "vue", "nom": "Le Coulet", "km": 58.1, "lat": 44.11844, "lon": 3.61471, "info": "Point de vue · à 10 m de la trace", "osm": "node/6646347389"},
@@ -54,12 +54,9 @@ window.POIS["les-cevennes-au-printemps-en-3-jours"] = [
   {"type": "vue", "nom": "Point de vue", "km": 92.2, "lat": 44.14563, "lon": 3.65566, "info": "Point de vue · à 420 m de la trace", "osm": "node/9830580141"},
   {"type": "bivouac", "nom": "Aire naturelle de l’Aigoual", "km": 96.0, "lat": 44.1609, "lon": 3.60982, "info": "Camping · à 640 m de la trace", "osm": "node/5856575464"},
   {"type": "bivouac", "nom": "L'Hospitalet", "km": 104.4, "lat": 44.22764, "lon": 3.61903, "info": "Chambre d'hôtes · à 80 m de la trace", "osm": "node/4939781142"},
-  {"type": "resto", "nom": "Als Dos Corses", "km": 118.2, "lat": 44.24471, "lon": 3.6538, "info": "Restaurant · à 450 m de la trace", "osm": "node/1330093916"},
   {"type": "eau", "nom": "Point d'eau potable", "km": 118.2, "lat": 44.24599, "lon": 3.6522, "info": "Point d'eau potable · à 610 m de la trace", "osm": "node/1330093998"},
   {"type": "ravito", "nom": "Alimentation Des Cévennes", "km": 118.2, "lat": 44.24448, "lon": 3.6539, "info": "Épicerie · horaires : Tu-Sa 07:30-12:30,16:00-19:30; Su 07:30-12:30 · à 430 m de la trace", "osm": "node/4939778520"},
-  {"type": "resto", "nom": "Café des Cévennes", "km": 118.2, "lat": 44.24441, "lon": 3.654, "info": "Café · horaires : Tu-Sa 07:30-12:30,16:00-19:30; Su 07:30-12:30 · à 420 m de la trace", "osm": "node/4939780958"},
   {"type": "bivouac", "nom": "La Perception", "km": 118.2, "lat": 44.24534, "lon": 3.65284, "info": "Chambre d'hôtes · à 530 m de la trace", "osm": "node/9846082956"},
-  {"type": "resto", "nom": "Le Château", "km": 118.2, "lat": 44.2451, "lon": 3.65335, "info": "Restaurant · horaires : 12:00-22:00 · à 500 m de la trace", "osm": "node/9943134056"},
   {"type": "bivouac", "nom": "La Croisette Gite d'Etape & Camping", "km": 119.2, "lat": 44.24243, "lon": 3.65956, "info": "Auberge de jeunesse · à 10 m de la trace", "osm": "node/4939781221"},
   {"type": "bivouac", "nom": "La Croisette", "km": 119.4, "lat": 44.24212, "lon": 3.6596, "info": "Camping · à 20 m de la trace", "osm": "way/167176415"},
   {"type": "vue", "nom": "Extrémité Nord du Castellas", "km": 120.5, "lat": 44.24715, "lon": 3.6533, "info": "Point de vue · à 690 m de la trace", "osm": "node/1785983590"},
@@ -90,7 +87,7 @@ window.POIS["les-cevennes-au-printemps-en-3-jours"] = [
   {"type": "resto", "nom": "Bistro Hotel des Gorges du Tarn", "km": 146.7, "lat": 44.32176, "lon": 3.59594, "info": "Bar · à 50 m de la trace", "osm": "node/13985844053"},
   {"type": "bivouac", "nom": "Hôtel des gorges du Tarn", "km": 146.7, "lat": 44.32185, "lon": 3.59561, "info": "Hôtel · à 70 m de la trace", "osm": "way/177939238"},
   {"type": "bivouac", "nom": "Centre d'accueil des Cévennes", "km": 146.7, "lat": 44.32155, "lon": 3.59804, "info": "Auberge de jeunesse · à 120 m de la trace", "osm": "way/177939267"},
-  {"type": "eau", "nom": "Robinet", "km": 146.8, "lat": 44.32282, "lon": 3.5962, "info": "Point d'eau potable · à 10 m de la trace", "osm": "node/14050667091"},
+  {"type": "eau", "nom": "Point d'eau potable", "km": 146.8, "lat": 44.32282, "lon": 3.5962, "info": "Point d'eau potable · à 10 m de la trace", "osm": "node/14050667091"},
   {"type": "ravito", "nom": "Bio'Jour", "km": 146.9, "lat": 44.32395, "lon": 3.59552, "info": "Supermarché · horaires : Tu-Fr 09:00-13:00,15:30-19:00; Sa 09:00-13:00,15:30-18:30 · à 30 m de la trace", "osm": "node/2535193255"},
   {"type": "resto", "nom": "Cave du 25", "km": 147.0, "lat": 44.32287, "lon": 3.59511, "info": "Bar · à 80 m de la trace", "osm": "node/2535294654"},
   {"type": "resto", "nom": "La Madeleine", "km": 147.1, "lat": 44.32373, "lon": 3.59401, "info": "Bar · à 50 m de la trace", "osm": "node/2401443371"},

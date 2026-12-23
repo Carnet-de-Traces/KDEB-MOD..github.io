@@ -1,7 +1,7 @@
 // Fichier GÉNÉRÉ par le robot POI (OpenStreetMap, rayon 1000 m) : ne pas modifier à la main.
 // Pour supprimer un point : ajoute son code "osm" dans "pois_exclus" de data/cretes-du-jura-en-3-jours.js
-// auto : rayon=1000 trace=ebfba6ac0d recherches=2cee00
-// éléments OpenStreetMap reçus par morceau de 25 km : [45, 14]
+// auto : rayon=1000 trace=ebfba6ac0d recherches=1da4d0
+// éléments OpenStreetMap reçus par tranche de 25 km : [177, 85]
 window.POIS = window.POIS || {};
 window.POIS["cretes-du-jura-en-3-jours"] = [
   {"type": "ravito", "nom": "Sherpa", "km": 0.0, "lat": 46.36722, "lon": 5.99523, "info": "Épicerie · horaires : Mo-Su,PH 08:00-19:00 · à 130 m de la trace", "osm": "node/4961571923"},
@@ -19,7 +19,6 @@ window.POIS["cretes-du-jura-en-3-jours"] = [
   {"type": "resto", "nom": "Le Slalom", "km": 2.0, "lat": 46.36716, "lon": 6.01536, "info": "Café · à 70 m de la trace", "osm": "node/1268913059"},
   {"type": "eau", "nom": "Point d'eau potable", "km": 2.0, "lat": 46.36768, "lon": 6.01571, "info": "Point d'eau potable · à 120 m de la trace", "osm": "node/6173431432"},
   {"type": "vue", "nom": "Point de vue", "km": 2.6, "lat": 46.36048, "lon": 6.01726, "info": "Point de vue · à 720 m de la trace", "osm": "node/8869295419"},
-  {"type": "resto", "nom": "Le Grand Tétras", "km": 4.1, "lat": 46.3574, "lon": 6.0174, "info": "Café · à 500 m de la trace", "osm": "node/1268913053"},
   {"type": "vue", "nom": "Point de vue", "km": 4.1, "lat": 46.35861, "lon": 6.01806, "info": "Point de vue · à 620 m de la trace", "osm": "node/1898536615"},
   {"type": "vue", "nom": "Point de vue", "km": 4.1, "lat": 46.35556, "lon": 6.01526, "info": "Point de vue · à 270 m de la trace", "osm": "node/14011502501"},
   {"type": "vue", "nom": "Point de vue", "km": 4.6, "lat": 46.35106, "lon": 6.0101, "info": "Point de vue · à 10 m de la trace", "osm": "node/14011502503"},
@@ -29,7 +28,6 @@ window.POIS["cretes-du-jura-en-3-jours"] = [
   {"type": "bivouac", "nom": "Chalet Bévy", "km": 9.0, "lat": 46.31558, "lon": 6.00033, "info": "Abri · à 780 m de la trace", "osm": "way/143548809"},
   {"type": "resto", "nom": "La Catheline", "km": 13.3, "lat": 46.29377, "lon": 5.96052, "info": "Restaurant · à 50 m de la trace", "osm": "node/4966122925"},
   {"type": "bivouac", "nom": "Camping", "km": 13.9, "lat": 46.29302, "lon": 5.95443, "info": "Camping · à 30 m de la trace", "osm": "node/13116748757"},
-  {"type": "resto", "nom": "Chalet Pointu", "km": 13.9, "lat": 46.29824, "lon": 5.9486, "info": "Café · à 760 m de la trace", "osm": "node/13921140301"},
   {"type": "bivouac", "nom": "Camping", "km": 13.9, "lat": 46.29849, "lon": 5.94875, "info": "Camping · à 780 m de la trace", "osm": "node/14081771890"},
   {"type": "bivouac", "nom": "Refuge de la Loge", "km": 13.9, "lat": 46.29276, "lon": 5.95427, "info": "Refuge · à 40 m de la trace", "osm": "way/163399747"},
   {"type": "vue", "nom": "Point de vue", "km": 16.2, "lat": 46.27756, "lon": 5.9525, "info": "Point de vue · à 50 m de la trace", "osm": "node/11228843339"},
