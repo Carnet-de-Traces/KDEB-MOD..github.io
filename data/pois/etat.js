@@ -8,11 +8,10 @@ window.ETAT_POIS = {
   "rayon": 1000
  },
  "ardennes-arbalete": {
-  "etat": "en_attente",
-  "maj": "2026-12-23T18:28Z",
-  "obtenus": 0,
-  "rayon": 1000,
-  "total": 15
+  "etat": "ok",
+  "maj": "2026-12-23T18:52Z",
+  "poi": 792,
+  "rayon": 1000
  },
  "briancon-cannes": {
   "etat": "ok",
@@ -27,11 +26,10 @@ window.ETAT_POIS = {
   "rayon": 1000
  },
  "des-lacs-et-des-copains-en-2-jours": {
-  "etat": "en_attente",
-  "maj": "2026-12-23T18:28Z",
-  "obtenus": 0,
-  "rayon": 1000,
-  "total": 6
+  "etat": "ok",
+  "maj": "2026-12-23T18:45Z",
+  "poi": 120,
+  "rayon": 1000
  },
  "entre-tmv-et-la-route-des-vins-3-jours": {
   "etat": "ok",
@@ -40,11 +38,10 @@ window.ETAT_POIS = {
   "rayon": 1000
  },
  "flandrien-challenge": {
-  "etat": "en_attente",
-  "maj": "2026-12-23T18:28Z",
-  "obtenus": 0,
-  "rayon": 1000,
-  "total": 13
+  "etat": "ok",
+  "maj": "2026-12-23T18:49Z",
+  "poi": 893,
+  "rayon": 1000
  },
  "les-cevennes-au-printemps-en-3-jours": {
   "etat": "ok",
@@ -53,11 +50,10 @@ window.ETAT_POIS = {
   "rayon": 1000
  },
  "route-les-monts": {
-  "etat": "en_attente",
-  "maj": "2026-12-23T18:28Z",
-  "obtenus": 1,
-  "rayon": 1000,
-  "total": 5
+  "etat": "ok",
+  "maj": "2026-12-23T18:41Z",
+  "poi": 108,
+  "rayon": 1000
  },
  "tmv-vosges-2026": {
   "etat": "ok",
@@ -66,17 +62,15 @@ window.ETAT_POIS = {
   "rayon": 1000
  },
  "vtt-kemmel-mont-noir-et-mont-des-cats": {
-  "etat": "en_attente",
-  "maj": "2026-12-23T18:28Z",
-  "obtenus": 0,
-  "rayon": 1000,
-  "total": 4
+  "etat": "ok",
+  "maj": "2026-12-23T18:44Z",
+  "poi": 116,
+  "rayon": 1000
  },
  "vtt-mont-des-cats-mont-noir-et-kemmel": {
-  "etat": "en_attente",
-  "maj": "2026-12-23T18:28Z",
-  "obtenus": 0,
-  "rayon": 1000,
-  "total": 3
+  "etat": "ok",
+  "maj": "2026-12-23T18:42Z",
+  "poi": 119,
+  "rayon": 1000
  }
 };
